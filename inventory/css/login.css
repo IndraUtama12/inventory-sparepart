@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image:linear-gradient(rgba(10, 10, 10, 0.75), rgba(5, 5, 5, 0.75)), url(../img/bg-01.jpg);
+  background-size: cover;
+  overflow: hidden;
+}
+.container{
+    position: relative;
+    max-width: 350px;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 15px 25px;
+    border-radius: 10px;
+}
+
+.container .form{
+    padding: 20px;
+}
+.form .input{
+    position: relative;
+    margin-top: 25px;
+    height: 40px;
+    width: 100%;
+} 
+
+.input input{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc;
+    border-top: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+.input input:is(:focus, :valid){
+    border-bottom-color: #ff0000;
+}
+.input i{
+    position: absolute;
+    top: 50%;
+    right: 0%;
+    transform: translate(-10%,-40%);
+    color: #999;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+.input input:is(:focus, :valid)~i{
+    color: #ff0000;
+}
+.form .button input{
+    border: none;
+    color: #fff;
+    letter-spacing: 1px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    background: #ED213A;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #93291E, #ED213A);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #93291E, #ED213A); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+.button input:hover{
+    background-color: #ff0000;
+}
+  

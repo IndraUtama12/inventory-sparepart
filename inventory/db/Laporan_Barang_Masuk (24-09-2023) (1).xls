@@ -1,0 +1,87 @@
+
+
+ 	
+
+<body>
+<center>
+<h2>Laporan Barang Masuk Bulan 9 Tahun 2023</h2>
+</center>
+<table border="1">
+  <tr>
+											<th>No</th>
+											<th>Id Transaksi</th>
+											<th>Tanggal Masuk</th>
+											<th>Kode Barang</th>
+											<th>Nama Barang</th>
+										
+											
+											
+
+											<th>Jumlah Masuk</th>
+											<th>Satuan Barang</th>
+										
+                                         
+                                        </tr>
+	
+
+                    									
+                                        <tr>
+                                            <td>1</td>
+											<td>TRM-0923001</td>
+											<td>2023-09-13</td>
+											<td>BAR-0121001</td>
+											<td>Nutrisari</td>
+											<td>8</td>
+										<td>Pack</td>
+								
+
+                                        </tr>
+														</table>	
+					</body>
+                                
+		
+		
+							<div class="table-responsive">
+							
+                                <table  class="display table table-bordered" id="transaksi">
+								
+                                     <thead>
+                                      <tr>
+											<th>No</th>
+											<th>Id Transaksi</th>
+											<th>Tanggal Masuk</th>
+											<th>Kode Barang</th>
+											<th>Nama Barang</th>
+											<th>Pengirim</th>
+											<th>Jumlah Masuk</th>
+											<th>Satuan Barang</th>
+						
+                                        </tr>
+                                    </thead>
+		<tbody>
+									
+		
+			
+						 <tr>
+                                            <td>1</td>
+											<td>TRM-0923001</td>
+											<td>2023-09-13</td>
+											<td>BAR-0121001</td>
+											<td>Nutrisari</td>
+											
+											<td><br />
+<b>Warning</b>:  Undefined array key "pengirim" in <b>D:\xampp\htdocs\Kuliah\SKRIPSI\inventory\page\laporan\export_laporan_barangmasuk_excel.php</b> on line <b>170</b><br />
+</td>
+									
+                                         
+											<td>8</td>
+											<td>Pack</td>
+								
+								
+
+                                        </tr>
+						    </tbody>
+	</table>
+</div>
+	
+	

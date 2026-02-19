@@ -1,0 +1,56 @@
+
+
+ 	
+
+<body>
+<center>
+<h2>Laporan Barang Masuk Bulan 1 Tahun 2018</h2>
+</center>
+<table border="1">
+  <tr>
+											<th>No</th>
+											<th>Id Transaksi</th>
+											<th>Tanggal Masuk</th>
+											<th>Kode Barang</th>
+											<th>Nama Barang</th>
+										
+											
+											
+
+											<th>Jumlah Masuk</th>
+											<th>Satuan Barang</th>
+										
+                                         
+                                        </tr>
+	
+
+                    					</table>	
+					</body>
+                                
+		
+		
+							<div class="table-responsive">
+							
+                                <table  class="display table table-bordered" id="transaksi">
+								
+                                     <thead>
+                                      <tr>
+											<th>No</th>
+											<th>Id Transaksi</th>
+											<th>Tanggal Masuk</th>
+											<th>Kode Barang</th>
+											<th>Nama Barang</th>
+											<th>Pengirim</th>
+											<th>Jumlah Masuk</th>
+											<th>Satuan Barang</th>
+						
+                                        </tr>
+                                    </thead>
+		<tbody>
+									
+		
+		    </tbody>
+	</table>
+</div>
+	
+	
